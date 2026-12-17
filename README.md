@@ -61,11 +61,12 @@ flowchart TD
 | Variable          | Description                                   |
 |-------------------|-----------------------------------------------|
 | `MONGO_URI`       | MongoDB connection string.                    |
-| `MONGO_DATABASE`  | Name of the MongoDB database to use.         |
-| `MONGO_COLLECTION`| Name of the collection for storing records.   |
+| `MONGO_DATABASE`  | Name of the MongoDB database.                 |
+| `MONGO_COLLECTION`| Name of the collection in MongoDB.            |
 
-## API Endpoints
-- **POST /analyze**: Accepts an image for analysis and returns detection results.
+## API/CLI Details
+### API Endpoints
+- **POST /api/compare-old-new/{model_id}**: Compares results from old and new models based on uploaded images.
 
 ## Entrypoints
 - `backend/main.py`
@@ -74,15 +75,13 @@ flowchart TD
 ## Integrations
 - FastAPI
 - PyTorch
-- MongoDB (via Motor)
-- React
-- Vite
+- MongoDB
 
 ## Health Report
-| Area                          | Status  | Detail                                         |
-|-------------------------------|---------|------------------------------------------------|
-| Code Structure                | ok      | Well-organized with clear separation of concerns. |
+| Area                          | Status  | Detail                                           |
+|-------------------------------|---------|--------------------------------------------------|
+| Code Structure                | ok      | Code is well-structured with clear separation of concerns. |
 | Dependencies                   | ok      | All required dependencies are listed in requirements.txt. |
-| Configuration                  | ok      | Environment variables are clearly defined.     |
-| API & Endpoints               | ok      | API endpoints are well-documented and functional. |
-| README Sync                   | ok      | README is up-to-date with the current implementation. |
+| Configuration                  | ok      | Environment variables are defined and used correctly. |
+| API & Endpoints                | ok      | API endpoints are defined and functional.       |
+| README Sync                    | ok      | README is up-to-date with the current implementation. |
